@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vivian-risk-lab.github.io/sitemap.xml
